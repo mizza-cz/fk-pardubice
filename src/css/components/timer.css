@@ -1,0 +1,32 @@
+@layer components {
+    .timer {
+        display: flex;
+        gap: 2rem;
+        margin-bottom: 1.5rem;
+    }
+    .timer__item {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .timer__value {
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+
+    .timer__label {
+        font-size: 16px;
+        line-height: 22px;
+        color: #8b8f8e;
+        font-weight: 700;
+    }
+
+    @screen sm {
+        .timer__value {
+            font-size: 40px;
+            line-height: 50px;
+        }
+    }
+}

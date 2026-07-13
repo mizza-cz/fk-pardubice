@@ -1,0 +1,157 @@
+@layer components {
+    .topstory-thumbnail {
+        width: 100%;
+    }
+    @media (min-width: 800px) {
+        .topstory-thumbnail {
+            width: 60vw;
+            height: 400px;
+        }
+    }
+    @media (min-width: 992px) {
+        .topstory-thumbnail {
+            width: 640px;
+        }
+    }
+    @media (min-width: 1132px) {
+        .topstory-content {
+            max-width: 800px;
+        }
+        .topstory-thumbnail {
+            width: 50vw;
+            height: 550px;
+        }
+    }
+    @media (min-width: 1600px) {
+        .topstory-thumbnail {
+            width: 1052px;
+        }
+        section[aria-label='TOP articles'] article > div {
+            @apply justify-end;
+        }
+        section[aria-label='TOP articles'] .tns-nav {
+            @apply container;
+        }
+    }
+
+    @screen md {
+        .topstory-thumbnail {
+            clip-path: path('M.66,.5S99.12,360.39,316.8,550.5h735.85V.5H.66Z');
+        }
+
+        section[aria-label='TOP articles']:not(.topstory_v2) .tns-nav {
+            @apply md:justify-start;
+        }
+    }
+
+    section[aria-label='TOP articles'] .tns-nav {
+        @apply absolute bottom-8 left-0 right-0 mx-auto flex items-stretch justify-center gap-2 px-4;
+    }
+    section[aria-label='TOP articles'] .tns-nav > button {
+        @apply relative z-10 h-4 w-4 rounded-full border border-white transition-all duration-300 ease-linear [&.tns-nav-active]:bg-white;
+    }
+
+    /* topstory_v2 */
+    .topstory_v2 .topstory-thumbnail {
+        clip-path: unset;
+    }
+
+    @screen lg {
+        section[aria-label='TOP articles'].topstory_v2 .tns-nav {
+            bottom: -2rem !important;
+            padding: 0;
+        }
+
+        section[aria-label='TOP articles'].topstory_v2 .tns-nav > button {
+            background: #eaecf2;
+            height: 4px;
+            border-radius: 48px;
+            width: 100%;
+        }
+
+        section[aria-label='TOP articles'].topstory_v2 .tns-nav > button.tns-nav-active {
+            background: linear-gradient(to right, #eb0000 50%, #eaecf2 50%);
+        }
+
+        section[aria-label='TOP articles'].topstory_v2 .tns-item:before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background-image: linear-gradient(0deg, rgba(235, 0, 0, 0.6) 0%, rgba(235, 0, 0, 0) 80%) !important;
+        }
+    }
+    /* topstory_v3 */
+    .topstory_v3 .topstory-thumbnail {
+    }
+    section[aria-label='TOP articles'].topstory_v3 .tns-nav {
+        @apply absolute bottom-8 left-16  flex items-stretch gap-2 px-4;
+    }
+    section[aria-label='TOP articles'].topstory_v3 .tns-nav > button {
+        @apply relative z-10 h-4 w-4 rounded-full border border-white transition-all duration-300 ease-linear [&.tns-nav-active]:bg-white;
+    }
+
+    .topstory-game {
+        border-radius: 8px;
+        max-width: 408px;
+        right: -16px;
+        z-index: 10;
+        top: 30px;
+        height: calc(100% - 60px) !important;
+        color: #8b8f8e;
+        @media (max-width: 1131px) {
+            max-width: 100%;
+            height: 100%;
+            position: relative;
+            border-radius: 0;
+            padding-top: 60px;
+            padding-bottom: 60px;
+            margin-top: 32px;
+            right: -0px;
+            top: 0;
+        }
+    }
+    .topstory_v3 .topstory-thumbnail {
+        clip-path: unset;
+    }
+
+    .topstory_v3 article img {
+        filter: brightness(60%) contrast(110%);
+    }
+    .topstory-img {
+        clip-path: path('M1174,0 S1145,347,710,830 H0 V0 H1053 Z');
+        position: relative;
+        @media (max-width: 1131px) {
+            clip-path: unset;
+        }
+    }
+    .topstory-img:before {
+        /* content: '';
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background: linear-gradient(0deg, rgba(37, 54, 115, 0.6) 0%, rgba(37, 54, 115, 0.1) 80%) !important; */
+        display: none;
+    }
+
+    @media (min-width: 1320px) {
+        .topstory-content {
+            max-width: 800px;
+        }
+    }
+    @media (max-width: 1319px) {
+        .topstory-content {
+            max-width: 600px;
+        }
+    }
+    @media (max-width: 1131px) {
+        .topstory-content {
+            max-width: 100%;
+        }
+        .topstory_v3 .tns-nav {
+            left: 0 !important;
+            right: 0 !important;
+            margin: 0 auto;
+        }
+    }
+}
