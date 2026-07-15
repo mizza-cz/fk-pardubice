@@ -5,7 +5,7 @@
     </head>
     <body>
         @@include('./components/header.html')
-        <div class="mx-auto mb-14 grid grid-cols-3 gap-10 print:flex print:flex-col xs:container xs:print:max-w-full sm:pt-10">
+        <div class="mx-auto mb-14 grid grid-cols-3 gap-10 xs:container sm:pt-10 print:flex print:flex-col xs:print:max-w-full">
             <main aria-labelledby="subpage-title" class="col-span-3 lg:col-span-2">
                 <figure class="border-b-4 border-b-primary">
                     <img
@@ -29,8 +29,8 @@
                         class="relative z-10 mb-8 grid grid-cols-heroMatches items-center gap-8 bg-mainPattern bg-cover bg-center px-4 py-6 sm:px-8 md:gap-16 lg:px-12"
                     >
                         <div class="flex flex-col items-center gap-4 sm:flex-row sm:justify-end">
-                            <b class="order-2 hidden text-end leading-5 text-white print:block sm:order-1 sm:block">FC Hradec Králové</b>
-                            <b class="order-2 text-center leading-5 text-white print:hidden sm:order-1 sm:hidden">HRK</b>
+                            <b class="order-2 hidden text-end leading-5 text-white sm:order-1 sm:block print:block">FC Hradec Králové</b>
+                            <b class="order-2 text-center leading-5 text-white sm:order-1 sm:hidden print:hidden">HRK</b>
                             <img
                                 src="https://www.fchk.cz/znaky/hkr.png"
                                 width="64"
@@ -61,18 +61,16 @@
                                 loading="lazy"
                                 alt="Team logo"
                             />
-                            <b class="hidden leading-5 text-white print:block sm:block">FC Pardubice</b>
-                            <b class="text-center leading-5 text-white print:hidden sm:hidden">PCE</b>
+                            <b class="hidden leading-5 text-white sm:block print:block">FC Pardubice</b>
+                            <b class="text-center leading-5 text-white sm:hidden print:hidden">PCE</b>
                         </div>
                     </div>
                 </div>
                 <div class="w-full px-4 xs:px-0 lg:px-72">
                     <div class="mb-4 flex flex-wrap items-center gap-6">
-                        <time class="rounded-[20px_3px_20px_3px] bg-secondary px-4 py-2 text-sm font-bold leading-4 text-white" datetime="YYYY-MM-DD">
-                            6. 11. 2022
-                        </time>
+                        <time class="bg-secondary px-4 py-2 text-sm font-bold leading-4 text-white" datetime="YYYY-MM-DD"> 6. 11. 2022 </time>
                         <span class="text-sm font-bold uppercase text-secondary">Utkání A-týmu</span>
-                        <button class="ml-auto flex w-full items-center gap-2 text-xs hover:underline print:hidden xs:w-max" onclick="window.print()">
+                        <button class="ml-auto flex w-full items-center gap-2 text-xs hover:underline xs:w-max print:hidden" onclick="window.print()">
                             <svg width="16" height="16">
                                 <use xlink:href="#printer"></use>
                             </svg>

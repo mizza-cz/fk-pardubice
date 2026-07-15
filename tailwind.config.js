@@ -29,6 +29,7 @@ module.exports = {
         // Typography
         fontFamily: {
             sans: ['DM Sans', 'sans-serif'],
+            heading: ['Field Gothic', 'sans-serif'],
         },
         // Custom
         extend: {

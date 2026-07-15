@@ -5,7 +5,7 @@
     </head>
     <body>
         @@include('./components/header.html')
-        <div class="mx-auto mb-14 grid grid-cols-3 gap-10 print:flex print:flex-col xs:container xs:print:max-w-full sm:pt-10">
+        <div class="mx-auto mb-14 grid grid-cols-3 gap-10 xs:container sm:pt-10 print:flex print:flex-col xs:print:max-w-full">
             <main aria-labelledby="subpage-title" class="col-span-3 lg:col-span-2">
                 <figure class="border-b-4 border-b-primary">
                     <img
@@ -24,13 +24,11 @@
                         alt=""
                     />
                 </figure>
-                <div class="px-4 pt-8 print:px-0 xs:px-0 lg:px-72">
+                <div class="px-4 pt-8 xs:px-0 lg:px-72 print:px-0">
                     <div class="mb-4 flex flex-wrap items-center gap-6">
-                        <time class="rounded-[20px_3px_20px_3px] bg-secondary px-4 py-2 text-sm font-bold leading-4 text-white" datetime="YYYY-MM-DD">
-                            6. 11. 2022
-                        </time>
+                        <time class="bg-secondary px-4 py-2 text-sm font-bold leading-4 text-white" datetime="YYYY-MM-DD"> 6. 11. 2022 </time>
                         <span class="text-sm font-bold uppercase text-secondary">A-tým</span>
-                        <button class="ml-auto flex w-full items-center gap-2 text-xs hover:underline print:hidden xs:w-max" onclick="window.print()">
+                        <button class="ml-auto flex w-full items-center gap-2 text-xs hover:underline xs:w-max print:hidden" onclick="window.print()">
                             <svg width="16" height="16">
                                 <use xlink:href="#printer"></use>
                             </svg>
