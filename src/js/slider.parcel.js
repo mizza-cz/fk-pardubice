@@ -64,31 +64,33 @@ if (matches) {
 }
 
 const bottomPartners = document.querySelector('#bottom-partners-slider');
+
 if (bottomPartners) {
-    const bottomPartnersSlider = new tns({
-        container: bottomPartners,
-        nav: false,
-        controls: false,
-        mouseDrag: false,
-        loop: true,
-        autoplay: true,
-        autoplayButtonOutput: false,
-        autoplayTimeout: 3000,
-        gutter: 40,
-        items: 2,
-        responsive: {
-            672: {
-                items: 3,
+    const slides = bottomPartners.children;
+
+    if (slides.length <= 3) {
+        bottomPartners.style.display = 'flex';
+        bottomPartners.style.justifyContent = 'center';
+        bottomPartners.style.alignItems = 'center';
+        bottomPartners.style.gap = '40px';
+    } else {
+        tns({
+            container: bottomPartners,
+            nav: false,
+            controls: false,
+            mouseDrag: false,
+            loop: true,
+            autoplay: true,
+            autoplayButtonOutput: false,
+            autoplayTimeout: 3000,
+            gutter: 40,
+            items: 2,
+            responsive: {
+                672: { items: 3 },
+                800: { items: 4 },
+                1132: { items: 5 },
+                1312: { items: 6 },
             },
-            800: {
-                items: 4,
-            },
-            1132: {
-                items: 5,
-            },
-            1312: {
-                items: 6,
-            },
-        },
-    });
+        });
+    }
 }

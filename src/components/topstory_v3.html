@@ -39,7 +39,7 @@
         </div>
 
         <div
-            class="topstory-game flex h-full w-full flex-col items-center justify-center bg-[rgba(73,80,101,0.9)] py-10 backdrop-blur-[16px] lg:absolute"
+            class="topstory-game flex h-full w-full flex-col items-center justify-center bg-[rgba(223,32,45,0.7)] py-10 backdrop-blur-[16px] lg:absolute"
         >
             <div class="mb-4 text-center">
                 <div class="flex items-center gap-1 text-xs font-bold">
@@ -48,21 +48,21 @@
                     <img src="/dist/img/oris.svg" width="42" height="12" class="aspect-square object-contain" loading="lazy" alt="Oris" />
                 </div>
             </div>
-            <div class="timer" role="timer" aria-label="A timer, counting down to {{ eventName }}" data-endtime="2025-11-30T02:00">
+            <div class="timer" role="timer" aria-label="A timer, counting down to {{ eventName }}" data-endtime="2026-11-30T02:00">
                 <span class="timer__item" id="timer-days-1">
-                    <span class="timer__label timer__label-days" id="countdown-days-label-1">dní</span>
+                    <span class="timer__label timer__label-days text-primary-dark" id="countdown-days-label-1">dní</span>
                     <span class="timer__value font-bold text-white" id="countdown-days-1">{{ days }}</span>
                 </span>
                 <span class="timer__item" id="timer-hours-1">
-                    <span class="timer__label" id="countdown-hours-label-1">hodin</span>
+                    <span class="timer__label text-primary-dark" id="countdown-hours-label-1">hodin</span>
                     <span class="timer__value font-bold text-white" id="countdown-hours-1">{{ hours }}</span>
                 </span>
                 <span class="timer__item" id="timer-minutes-1">
-                    <span class="timer__label" id="countdown-minutes-label-1">minut</span>
+                    <span class="timer__label text-primary-dark" id="countdown-minutes-label-1">minut</span>
                     <span class="timer__value font-bold text-white" id="countdown-minutes-1">{{ minutes }}</span>
                 </span>
                 <span class="timer__item" id="timer-seconds-1">
-                    <span class="timer__label" id="countdown-seconds-label-1">vteřin</span>
+                    <span class="timer__label text-primary-dark" id="countdown-seconds-label-1">vteřin</span>
                     <span class="timer__value font-bold text-white" id="countdown-seconds-1">{{ seconds }}</span>
                 </span>
             </div>
@@ -103,8 +103,8 @@
                 </a>
             </div>
             <div class="mt-8 flex flex-col items-center">
-                <a href="article.html" class="flex items-center gap-2 text-sm font-bold text-primary hover:underline">
-                    <svg width="12" height="16" class="fill-primary"><use xlink:href="#document"></use></svg>
+                <a href="article.html" class="flex items-center gap-2 text-sm font-bold text-white hover:underline">
+                    <svg width="12" height="16" class="fill-white"><use xlink:href="#document"></use></svg>
                     Preview
                 </a>
             </div>
